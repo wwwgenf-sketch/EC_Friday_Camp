@@ -1,0 +1,93 @@
+{
+  "settings": {
+    "sequential": true,
+    "groups": [
+      "A組",
+      "B組",
+      "C組"
+    ],
+    "colour_target": 10
+  },
+  "spots": [
+    {
+      "id": "loc1",
+      "name": "Location 1",
+      "task": "全組一齊跳起影相，要影到所有人雙腳同時離地",
+      "note": "創意影相",
+      "photo": "",
+      "wide": ""
+    },
+    {
+      "id": "loc2",
+      "name": "Location 2",
+      "task": "借位相：扮將隊友放喺手心，或扮托起現場地標",
+      "note": "創意影相",
+      "photo": "",
+      "wide": ""
+    },
+    {
+      "id": "loc3",
+      "name": "Location 3",
+      "task": "全組用身體砌出\"EC\"，影相交貨",
+      "note": "創意影相",
+      "photo": "",
+      "wide": ""
+    },
+    {
+      "id": "loc4",
+      "name": "Location 4",
+      "task": "全組單腳企穩 20 秒，期間無人隻腳掂地",
+      "note": "輕量體能",
+      "photo": "",
+      "wide": ""
+    },
+    {
+      "id": "loc5",
+      "name": "Location 5",
+      "task": "全組齊聲數拍子，一齊整齊做 10 下深蹲",
+      "note": "輕量體能",
+      "photo": "",
+      "wide": ""
+    },
+    {
+      "id": "loc6",
+      "name": "Location 6",
+      "task": "派人輪流同導師猜包剪揼，連續贏 3 次過關",
+      "note": "輕量體能",
+      "photo": "",
+      "wide": ""
+    },
+    {
+      "id": "loc7",
+      "name": "Location 7",
+      "task": "全組學同跳一段 10 秒舞步，拍片交貨",
+      "note": "表演創意",
+      "photo": "",
+      "wide": ""
+    },
+    {
+      "id": "loc8",
+      "name": "Location 8",
+      "task": "揀一件現場物品，拍一條 15 秒推銷廣告",
+      "note": "表演創意",
+      "photo": "",
+      "wide": ""
+    },
+    {
+      "id": "loc9",
+      "name": "Location 9",
+      "task": "30 秒內數清指定細節（例如樓梯有幾多級）",
+      "note": "觀察腦力",
+      "photo": "",
+      "wide": ""
+    },
+    {
+      "id": "loc10",
+      "name": "Location 10",
+      "task": "全組背誦傳道書 4:9-10，導師確認先過關",
+      "note": "金句",
+      "photo": "",
+      "wide": ""
+    }
+  ]
+}
